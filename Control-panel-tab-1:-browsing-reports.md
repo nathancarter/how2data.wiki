@@ -1,5 +1,5 @@
 
-The control panel has three tabs.  The first one is entitled "Browse reports" and lets you choose a report from the drop-down to view its contents on the right.
+The control panel has three tabs.  The first one is entitled "Browse reports" and lets you choose a report from the drop-down to view its contents on the right.  (See also [tab 2](https://github.com/nathancarter/how2data/wiki/Control-panel-tab-2:-view-and-edit-tasks-and-solutions) and [tab 3](https://github.com/nathancarter/how2data/wiki/Control-panel-tab-3:-build-the-site).)
 
 ![image](https://github.com/nathancarter/how2data/assets/1316622/d91f739a-0eea-43e0-9fcc-f1eea4ec3840)
 
