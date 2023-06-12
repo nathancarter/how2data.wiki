@@ -11,9 +11,9 @@
 ### Where do I start?
 
  1. Ensure you have a development environment set up.  (You do this only once.)  Choose one of the following:
-    * [Use GitHub Codespaces online (this option is not yet ready)](https://github.com/nathancarter/how2data/wiki/Developing-online)
     * [Use a development container](https://github.com/nathancarter/how2data/wiki/Developing-in-a-development-container)
     * [Use tools I have installed already](https://github.com/nathancarter/how2data/wiki/Developing-using-your-own-tools)
+    * [Use GitHub Codespaces online (this option is not yet ready)](https://github.com/nathancarter/how2data/wiki/Developing-online)
  2. Use your development environment to [launch the How to Data control panel](https://github.com/nathancarter/how2data/wiki/The-control-panel)
  3. Use the control panel to do any of the following
     * [Browse site stats and data](https://github.com/nathancarter/how2data/wiki/Control-panel-tab-1:-browsing-reports)
