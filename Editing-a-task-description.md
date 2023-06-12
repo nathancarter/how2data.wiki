@@ -15,3 +15,6 @@ To edit the description of the task, proceed as follows.
 
 ![image](https://github.com/nathancarter/how2data/assets/1316622/a8bbab1e-5a28-4f25-b754-e6af26feb223)
 
+You should see the new description in the blue box at the top of the task preview.
+
+You will then have changes in your copy of the repository that have not yet been published to the site!  See [need to add link here] for how to publish changes.
