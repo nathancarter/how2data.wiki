@@ -4,7 +4,7 @@ The control panel has three tabs. The second one is entitled "View/edit tasks an
 
 Because there are too many to cover on one page of this wiki, we link to separate pages in the list below, one for each action you can accomplish from this tab of the control panel.
 
- * Browsing and previewing the content of an existing task (This will become a link later.)
- * Editing the description of an existing task (This will become a link later.)
- * Editing an existing solution for a task (This will become a link later.)
- * Creating a new solution for an existing task (This will become a link later.)
+ * [Browsing and previewing the content of an existing task](https://github.com/nathancarter/how2data/wiki/Browsing-and-previewing-the-content-of-an-existing-task)
+ * [Editing the description of an existing task](https://github.com/nathancarter/how2data/wiki/Editing-a-task-description)
+ * [Editing an existing solution for a task](https://github.com/nathancarter/how2data/wiki/Editing-a-solution's-content)
+ * [Creating a new solution for an existing task](https://github.com/nathancarter/how2data/wiki/Adding-a-solution-to-an-existing-task)
