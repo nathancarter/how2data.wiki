@@ -1,4 +1,4 @@
-Here we assume that you are [previewing a task](https://github.com/nathancarter/how2data/wiki/Browsing-and-previewing-the-content-of-an-existing-task) using [the second tab in the control panel](https://github.com/nathancarter/how2data/wiki/Control-panel-tab-2---view-and-edit-tasks-and-solutions).
+Here we assume that you are [previewing a task](https://github.com/nathancarter/how2data/wiki/Browsing-and-previewing-the-content-of-an-existing-task) using [the second tab in the control panel](https://github.com/nathancarter/how2data/wiki/Control-panel-tab-2:-view-and-edit-tasks-and-solutions).
 
 To edit the description of the task, proceed as follows.
 
