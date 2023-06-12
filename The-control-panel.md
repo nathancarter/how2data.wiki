@@ -26,3 +26,12 @@ I'll assume you're using VS Code, which I recommend, but if you're not, skip to 
 The control panel is a web application that is running and being viewed on your own computer (that is, it is **not** a website from the internet, but just from your own PC).  It contains tools for browsing, previewing, and changing content in **your own copy** of the How to Data website, in the repository you've cloned from GitHub.
 
 Any changes you make in that repository you can then propose to the site owner for inclusion in the actual site online, as documented elsewhere in this wiki.
+
+## What if I'm not using VS Code?
+
+You can run the control panel from the command line, if you're in the repository folder.  You will need [Streamlit](https://streamlit.io/) installed.  The command you need to run appears in [the `tasks.json` file in this repostiory](https://github.com/nathancarter/how2data/blob/main/.vscode/tasks.json); see the command associated with "Open control panel."
+
+## How do I use the control panel?
+
+That content is forthcoming.
+
