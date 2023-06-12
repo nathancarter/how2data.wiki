@@ -33,5 +33,9 @@ You can run the control panel from the command line, if you're in the repository
 
 ## How do I use the control panel?
 
-That content is forthcoming.
+The control panel has three tabs, and each is documented separately.
+
+ * [Tab 1: Browse reports](https://github.com/nathancarter/how2data/wiki/Control-panel-tab-1:-browsing-reports)
+ * [Tab 2: View/edit tasks and solutions](https://github.com/nathancarter/how2data/wiki/Control-panel-tab-2:-view-and-edit-tasks-and-solutions)
+ * [Tab 3: Build the site](https://github.com/nathancarter/how2data/wiki/Control-panel-tab-3:-build-the-site)
 
