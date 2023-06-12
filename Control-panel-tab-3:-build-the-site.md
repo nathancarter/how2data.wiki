@@ -1,5 +1,5 @@
 
-The control panel has three tabs.  The third one is entitled "Build the site" and lets you take the two actions shown (and described in detail) in the screenshot below.
+The control panel has three tabs.  The third one is entitled "Build the site" and lets you take the two actions shown (and described in detail) in the screenshot below.  (See also [tab 1](https://github.com/nathancarter/how2data/wiki/Control-panel-tab-1:-browsing-reports) and [tab 2](https://github.com/nathancarter/how2data/wiki/Control-panel-tab-2:-view-and-edit-tasks-and-solutions).)
 
 ![image](https://github.com/nathancarter/how2data/assets/1316622/421c9a51-2afc-461a-bf4f-2025c5de44f9)
 
