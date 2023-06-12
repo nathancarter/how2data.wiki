@@ -19,7 +19,8 @@ What's in the source code repository?  Here's a quick tour of the contents of [t
 
 ### Files in the main folder
 
- * Many `.py` files in the main folder contain the code that builds the website and runs the control panel
- * A few `.sh` files in the main folder contain scripts that correspond to the VS Code tasks mentioned above
- * `Gemfile` and `Gemfile.lock` list the Ruby libraries needed by our website building tool, [Jekyll](https://jekyllrb.com/)
- * Various files that start with `pandoc` are configuration files that customize document conversions (e.g., PDF generation)
+ * Many `.py` files in the main folder contain the code that builds the website and runs the control panel.
+ * A few `.sh` files in the main folder contain scripts that correspond to the VS Code tasks mentioned above.
+ * The `CNAME` file is necessary for managing the how-to-data.org domain name.
+ * The `Gemfile` and `Gemfile.lock` files list the Ruby libraries needed by our website building tool, [Jekyll](https://jekyllrb.com/).
+ * Various files that start with `pandoc` are configuration files customize document conversions (e.g., PDF generation).
