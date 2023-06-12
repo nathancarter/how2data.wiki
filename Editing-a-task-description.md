@@ -17,4 +17,4 @@ To edit the description of the task, proceed as follows.
 
 You should see the new description in the blue box at the top of the task preview.
 
-You will then have changes in your copy of the repository that have not yet been published to the site!  See [need to add link here] for how to publish changes.
+You will then have changes in your copy of the repository that have not yet been published to the site!  [See here](https://github.com/nathancarter/how2data/wiki/Publishing-your-changes) for how to publish changes.
