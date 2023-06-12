@@ -20,4 +20,4 @@ To browse its solutions: Just scroll down and click to expand one.
 
 ![image](https://github.com/nathancarter/how2data/assets/1316622/8152e9e8-9c7e-46ea-914c-db811bcc56e1)
 
-To learn how to edit tasks and solutions, view [the other actions you can take from this tab of the control panel](https://github.com/nathancarter/how2data/wiki/Control-panel-tab-2---view-and-edit-tasks-and-solutions).
+To learn how to edit tasks and solutions, view [the other actions you can take from this tab of the control panel](https://github.com/nathancarter/how2data/wiki/Control-panel-tab-2:-view-and-edit-tasks-and-solutions).
