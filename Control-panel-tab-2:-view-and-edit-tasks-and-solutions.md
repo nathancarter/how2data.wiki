@@ -1,4 +1,4 @@
-The control panel has three tabs. The second one is entitled "View/edit tasks and solutions" and lets you do a lot of different activities.
+The control panel has three tabs. The second one is entitled "View/edit tasks and solutions" and lets you do a lot of different activities.  (See also [tab 1](https://github.com/nathancarter/how2data/wiki/Control-panel-tab-1:-browsing-reports) and [tab 3](https://github.com/nathancarter/how2data/wiki/Control-panel-tab-3:-build-the-site).)
 
 ![image](https://github.com/nathancarter/how2data/assets/1316622/0f28dc8b-24ec-4069-b9ec-516c58d3099a)
 
