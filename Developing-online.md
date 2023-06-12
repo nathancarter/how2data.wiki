@@ -1,0 +1,1 @@
+Eventually I would like to enable How to Data development using GitHub Codespaces, but currently my development container build process fails on GitHub's servers.  If you've got the skills to help debug that, please [contact me](mailto:ncarter@bentley.edu).  Until then, see [Developing on your own computer].  
