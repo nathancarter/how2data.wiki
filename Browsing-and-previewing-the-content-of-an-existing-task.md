@@ -18,6 +18,8 @@ All filenames shown in green in the preview are filenames in the source code rep
 
 To browse its solutions: Just scroll down and click to expand one.
 
+**IMPORTANT:** The task previews are generated from the results of having *built* the website on your machine.  If you have just cloned the repository for the first time and have not yet built the website even once, none of the task previews will have any content.  To fix that, build the site using [the third tab of the control panel.](https://github.com/nathancarter/how2data/wiki/Control-panel-tab-3:-build-the-site)
+
 ![image](https://github.com/nathancarter/how2data/assets/1316622/8152e9e8-9c7e-46ea-914c-db811bcc56e1)
 
 To learn how to edit tasks and solutions, view [the other actions you can take from this tab of the control panel](https://github.com/nathancarter/how2data/wiki/Control-panel-tab-2:-view-and-edit-tasks-and-solutions).
