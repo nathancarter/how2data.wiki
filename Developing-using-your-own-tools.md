@@ -8,6 +8,7 @@ This page will help you get your local machine set up for How to Data developmen
 ## The instructions
 
  1. If you need an editor, I recommend [Visual Studio Code](https://code.visualstudio.com/), because it can edit markdown files, Jupyter notebooks, scripts in Python, R, Julia, and more.  But perhaps you already have your own preferred IDE.  Just ensure you have some appropriate code editor installed.
+     * **Note:** If you use VS Code, when opening the repository, it may point out that the repository contains a development container definition, and ask you if you want to use it.  You should say NO, since the workflow on this wiki page is for using tools you already have installed on your computer.  If you would rather use a development container, you should follow [the instructions on another page](https://github.com/nathancarter/how2data/wiki/Developing-in-a-development-container) instead of these.
  2. I highly recommend installing [GitHub Desktop](https://desktop.github.com/) to make it easy to fetch our code, view your changes, and submit "pull requests," which are covered elsewhere in this wiki.  (If you're a git pro, you can skip this step.)
  3. Download our code by visiting [the main folder of our code repository](https://github.com/nathancarter/how2data) and using the buttons there to open the code repository on your computer using GitHub Desktop.  See the screenshot below for what to click, plus you will need to permit your browser to open GitHub Desktop, and choose a folder in which to store the downloaded code.
 
