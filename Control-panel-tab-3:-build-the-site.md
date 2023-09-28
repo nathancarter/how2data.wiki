@@ -11,3 +11,5 @@ The How to Data website build process is two steps, as you can see from the scre
      * _**This is the step shown on the left above, and it is the step that you almost certainly want to use.  Run this when you have added or changed a solution or task and want to update its preview according to your edits.**_
  2. The output from step 1 (stored in the `jekyll-input` folder) is built into a website using Jekyll, a tool for building static websites.
      * This step is typically run only by the project maintainer before publishing a new version of the website.
+
+This build process can also be run from the command line.  See [the documentation of the build script](https://github.com/nathancarter/how2data/wiki/How-the-build-system-works) for a deeper dive into the internals of the build process code.
